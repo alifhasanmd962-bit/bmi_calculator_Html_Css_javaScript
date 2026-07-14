@@ -1,54 +1,108 @@
-* *::before, *::after {
-    margin: 0;
+*, *::before, *::after{
     padding: 0;
+    margin: 0;
+    list-style: none;
     box-sizing: border-box;
 }
-.navber {
-    display:flex;
-    gap: 30px;
-    justify-content: center;
-    align-items: center;
+body{
+     font-family: "Archivo Black", sans-serif;
+     font-weight:600 ;
 }
- .red {
+.main{
+    width: 90%;
+    background-image: linear-gradient(#E13D45,#E13D97);
+     margin: 20px   auto;
+     border-radius: 10px;
+     padding: 30px;
+}
+.header{
+    color: #fff;
+    letter-spacing: 0.005cap;
+    font-size: 30px;
+}
+#form {
+    display: flex;
+    flex-direction: column;
+}
+label{
+    color: #fff;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 8px 0px;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    border-radius:7px ;
+    background-image: linear-gradient(#ebaeab,#ef8c8f);
+    border: none;
+    
+}
+::placeholder{
+    color:black;
+    opacity:0.5 ;
+    font-weight: 600;
+    font-family: "Righteous", sans-serif;
+}
+input:focus{
+    outline: none;
+}
+
+#button {
+    width: 140px;         
+    height: 42px;   
+    align-self: flex-start;
+    padding: 6px 14px;  
+    font-size: 17px;  
+    border-radius: 7px;    
+    color: black;
+    font-family: "Righteous", sans-serif;
+    margin: 15px 0 ;
+    border: none;
+    
+}
+.result {
+    box-shadow:0px 0px 0px  ;
+    background-color: #fff;
+    border-radius: 7px;
+    padding: 20px;
+    outline: none;
+    border: none;
+}
+.result h3{
+    font-size: 17px;
+}
+.result h2{
+    box-shadow: 0px 0px 0px;
+    background-color: #ebd1d1;
+    display: inline-block;
+    padding: 20px;
+    margin: 20px 0px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 50px;
+}
+.guide {
+    box-shadow:0px 0px 0px  ;
+    background-color: #fff;
+    border-radius: 7px;
+    padding: 20px;
+    outline: none;
+    border: none;
+    margin: 25px 0;
+}
+.guide h2 {
+    font-size: 25px;
     margin: 15px 0;
-    list-style: none;
-    width: 100px;
-    height: 100px;
-    background-color: red;
 }
 
- .blue {
-    margin: 15px 0;
-    list-style: none;
-    width: 100px;
-    height: 100px;
-    background-color:blue;
+.guide p {
+    font-size: 16px;
+    font-style: italic;
+    opacity: 0.5;
 }
-
-
- .yellow {
-    margin: 15px 0;
-    list-style: none;
-    width: 100px;
-    height: 100px;
-    background-color: yellow;
+.result{
+    display: none;
 }
-
-
- .black {
-    margin: 15px 0;
-    list-style: none;
-    width: 100px;
-    height: 100px;
-    background-color:black;
-}
-
-
- .pink {
-    margin: 15px 0;
-    list-style: none;
-    width: 100px;
-    height: 100px;
-    background-color:pink;
-}
+    
 
